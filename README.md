@@ -50,7 +50,7 @@
 ## 📫 Connect with Me
 
 * 💼 LinkedIn: (Add your link here)
-* 📧 Email: (Add your email here)
+* 📧 Email: aniketmalavekar84@gmail.com
 
 ---
 
